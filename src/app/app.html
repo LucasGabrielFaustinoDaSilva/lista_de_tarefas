@@ -1,0 +1,15 @@
+<div class="container">
+  <h1>Lista de Tarefas</h1>
+
+  <input [(ngModel)]="novaTarefa" placeholder="Digite uma tarefa" />
+  <button (click)="adicionarTarefa()">Adicionar</button>
+
+  <ul>
+    <li *ngFor="let tarefa of listaTarefas; let i = index">
+      {{ tarefa }}
+      <button (click)="removerTarefa(i)">Remover</button>
+    </li>
+  </ul>
+</div>
+
+<router-outlet />
